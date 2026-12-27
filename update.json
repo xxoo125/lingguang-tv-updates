@@ -1,15 +1,15 @@
 {
-  "version": "1.14",
-  "notes": "频道目录再修了几处小毛病：\n1. 画面卡顿时原来提示「按确定键换源」，现在改成「按住确定键换线路」。\n2. 台打不开时，提示改成「按上下键换台，或按住确定键重新找线路」。\n3. 目录里点到正在看的台，不会再盖掉「正在连接/缓冲中」的提示。\n4. 刚打开目录时，会自动滚到你正在看的台那一行（之前可能停在最上面）。\n5. 使用说明补上了新按键用法。",
-  "size": 67301,
-  "sha256": "197fa963e9a00ddadcf9b17beac263065f5b8160c31c0a96d7dbbde74d88c794",
+  "version": "1.15",
+  "notes": "缓冲的时候现在会显示实时网速：\n1. 画面缓冲时，左下角会显示「缓冲中… 1.2 MB/s」这样的实时网速，半秒更新一次。\n2. 缓冲时这条提示会一直留着，缓冲结束自动收起。\n3. 其他都没动。",
+  "size": 67302,
+  "sha256": "586a8960ea1ccb7932f381c0313351d029b027788cd9320f73b49592f74c31cc",
   "apks": [
-    "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.14.apk",
-    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.14/lingguang-tv-1.14.apk",
-    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.14/lingguang-tv-1.14.apk",
-    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.14/lingguang-tv-1.14.apk",
-    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.14/lingguang-tv-1.14.apk",
-    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.14/lingguang-tv-1.14.apk"
+    "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.15.apk",
+    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.15/lingguang-tv-1.15.apk",
+    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.15/lingguang-tv-1.15.apk",
+    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.15/lingguang-tv-1.15.apk",
+    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.15/lingguang-tv-1.15.apk",
+    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.15/lingguang-tv-1.15.apk"
   ],
   "page": "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases"
 }
