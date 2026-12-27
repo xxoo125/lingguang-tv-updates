@@ -1,15 +1,15 @@
 {
- "version": "1.19",
- "notes": "中间插播的广告会自动跳过去了\n1. 有些片源会在剧中间塞几秒钟别家的广告（比如赌博网站的片段），现在播放前会先看一眼片源给的播放清单，把这种夹在中间、从别的网址来的片段直接剔掉，不再放出来。\n2. 拿一部有广告的剧实测过：原来 1973 个小片段，剔掉 3 个广告片段，正好 6 秒，正片一秒没少。\n3. 要是广告直接烧在正片画面里（角落一直挂着水印、整段都是广告），播放器拿到的就是带广告的视频，这种去不掉，可以在详情页换一条线路试试。\n4. 直播部分没有动。\n5. 已经装了 1.18 的，打开就会提示升级到 1.19。",
- "size": 108856,
- "sha256": "def5153802cc2dd4e834376671ae59737da4cb5053f8748b2e73f41d14d89c2b",
+ "version": "1.20",
+ "notes": "点播里加了红果短剧\n1. 打开点播，最前面多了「红果短剧」，点进去就是它的推荐流，能一页页往下翻。\n2. 在红果里也能搜剧名，点进剧集选一集，放完自动接着下一集。\n3. 红果的片子是加密的，播放前会先自动下载、解密，第一次放要多等几秒（画面上有进度）；放过的集数会留着，再看不重新下。\n4. 红果要是看不了，会自动去原来的采集站找同名的剧接着放。\n5. 原来那 4 家采集站都还在，点顶上的分类就能切过去。\n6. 已经装了 1.19 的，打开就会提示升级到 1.20。",
+ "size": 14555819,
+ "sha256": "e1c2ec364fa5dad57fba49253d82ef4963bfb499990c0e7a93802fc0c9b7b1ab",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.19.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.19/lingguang-tv-1.19.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.19/lingguang-tv-1.19.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.19/lingguang-tv-1.19.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.19.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.19.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.20.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.20/lingguang-tv-1.20.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.20/lingguang-tv-1.20.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.20/lingguang-tv-1.20.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.20.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.20.apk"
  ],
  "page": "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases"
 }
