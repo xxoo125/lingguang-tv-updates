@@ -1,11 +1,15 @@
 {
-  "version": "1.5",
-  "notes": "这次修的是「收不到更新提示」。\n\n以前只有刚打开应用那一瞬间才会去问一次，而且走的是 GitHub 接口，国内经常连不上，连不上也不吭声，看着就像没推送。\n\n现在改成：\n- 每次回到主界面都会顺手看一眼有没有新版（隔几分钟才问一次，不费流量）；\n- 更新地址准备了好几条线路，哪条通用哪条；\n- 下载安装包也会自动换线路；\n- 按菜单键手动检查时，网络不通会直接告诉你「检查更新失败」，不再假装已经是最新版本。\n\n已经装了 1.3 或 1.4 的，装这一次之后，后面的更新就能收到了。",
+  "version": "1.6",
+  "notes": "这次做的是两件事：台好找了，更新也换成国内线路。\n1. 频道分了类：最上面是央视，从 CCTV-1 排到 CCTV-17，后面是 CCTV-4K、CCTV-8K；再往下是央视付费频道、CGTN、各省卫视，最后是苏州4K、延边卫视这些地方台。\n2. 上次看的台会记住，下次打开就停在它上面。\n3. 更新改走国内线路，检查和下载都更快；这条路不通时自动换回原来的线路。",
+  "size": 50132,
+  "sha256": "e28d784199c2ce52191737aa19c6e10d0d0d5016f1e48e1c9d335a82e3609139",
   "apks": [
-    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.5/lingguang-tv-1.5.apk",
-    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.5/lingguang-tv-1.5.apk",
-    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.5/lingguang-tv-1.5.apk",
-    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.5/lingguang-tv-1.5.apk",
-    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.5/lingguang-tv-1.5.apk"
-  ]
+    "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.6.apk",
+    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.6/lingguang-tv-1.6.apk",
+    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.6/lingguang-tv-1.6.apk",
+    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.6/lingguang-tv-1.6.apk",
+    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.6/lingguang-tv-1.6.apk",
+    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.6/lingguang-tv-1.6.apk"
+  ],
+  "page": "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases"
 }
