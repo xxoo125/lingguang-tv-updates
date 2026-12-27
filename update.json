@@ -1,15 +1,15 @@
 {
-  "version": "1.9",
-  "notes": "这次改的是画质：不光挑快的，还要挑清楚的。\n1. 进一个台，先同时试几条线路，看它画面是几P、清不清楚，再看网速够不够流畅播。\n2. 优先用最清楚的（比如 1080P），同样是 1080P 就选码率更高、画面更细腻的；网速带不动的会自动降一档用 720P，不会再卡。\n3. 开播时屏幕左上角会显示这个台的实际画质（比如 1080P），两秒后自己消失。\n4. 按确定键还是能手动换下一条线路。",
-  "size": 58397,
-  "sha256": "7ff279a874e57bf4ab7e9e47db77812ddf2c08ce56ac4434bb2061e23971309d",
+  "version": "1.10",
+  "notes": "这次改了三件事：\n1. 右上角那行操作提示去掉了，看剧时画面更干净；想再看的话，按遥控器的菜单键就能调出来。\n2. 遥控器上的音量键能直接用了：加音量、减音量、静音都可以（静音再按一下恢复声音）。左右键也还能调音量。\n3. 卫视线路重新筛了一遍：31 个卫视逐个试了线路，能播的才留下，大部分都有 1080P 高清，打不开的旧线路全清掉了。\n4. 顺手把安装包里几个没用的旧备份文件清了，包更小一点。",
+  "size": 54159,
+  "sha256": "67605e374db11db662411bc1011541e6a174ebf1434e7c606ddfc7bfe624ee90",
   "apks": [
-    "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.9.apk",
-    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.9/lingguang-tv-1.9.apk",
-    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.9/lingguang-tv-1.9.apk",
-    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.9/lingguang-tv-1.9.apk",
-    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.9/lingguang-tv-1.9.apk",
-    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.9/lingguang-tv-1.9.apk"
+    "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.10.apk",
+    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.10/lingguang-tv-1.10.apk",
+    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.10/lingguang-tv-1.10.apk",
+    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.10/lingguang-tv-1.10.apk",
+    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.10/lingguang-tv-1.10.apk",
+    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.10/lingguang-tv-1.10.apk"
   ],
   "page": "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases"
 }
