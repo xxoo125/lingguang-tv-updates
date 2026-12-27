@@ -1,15 +1,15 @@
 {
-  "version": "1.13",
-  "notes": "看直播时按确定键，现在会弹出频道目录：\n1. 所有频道一屏列出来，方向键挑，按确定直接换过去，不用一个台一个台翻。\n2. 正在看的台有蓝框标着；按返回键或菜单键关掉目录，画面不中断。\n3. 原来确定键的换线路功能没丢——现在改成按住确定键不放来换线路。",
-  "size": 67300,
-  "sha256": "fed60beac86d0d551cf44897096b99a9284412745fad0682e1c323cd4bc646e7",
+  "version": "1.14",
+  "notes": "频道目录再修了几处小毛病：\n1. 画面卡顿时原来提示「按确定键换源」，现在改成「按住确定键换线路」。\n2. 台打不开时，提示改成「按上下键换台，或按住确定键重新找线路」。\n3. 目录里点到正在看的台，不会再盖掉「正在连接/缓冲中」的提示。\n4. 刚打开目录时，会自动滚到你正在看的台那一行（之前可能停在最上面）。\n5. 使用说明补上了新按键用法。",
+  "size": 67301,
+  "sha256": "197fa963e9a00ddadcf9b17beac263065f5b8160c31c0a96d7dbbde74d88c794",
   "apks": [
-    "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.13.apk",
-    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.13/lingguang-tv-1.13.apk",
-    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.13/lingguang-tv-1.13.apk",
-    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.13/lingguang-tv-1.13.apk",
-    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.13/lingguang-tv-1.13.apk",
-    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.13/lingguang-tv-1.13.apk"
+    "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.14.apk",
+    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.14/lingguang-tv-1.14.apk",
+    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.14/lingguang-tv-1.14.apk",
+    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.14/lingguang-tv-1.14.apk",
+    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.14/lingguang-tv-1.14.apk",
+    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.14/lingguang-tv-1.14.apk"
   ],
   "page": "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases"
 }
