@@ -1,15 +1,15 @@
 {
-  "version": "1.11",
-  "notes": "界面整体重新做了一遍：\n1. 首页换成深色渐变底，频道卡片改成圆角卡片，选中的台会稍微放大、亮起来，看着更现代。\n2. 分类标题重新排版，前面加了一道亮色竖条，台数做成小标签。\n3. 升级提示和下载进度改成深色圆角弹窗，不再是老式白框。\n4. 播放页的提示和「装应用指南」页面一起换了配色。\n5. 频道和线路没有动，功能不变。",
+  "version": "1.12",
+  "notes": "修了频道卡片上的一个小毛病：\n1. 像「CCTV-12 社会与法」这种名字，以前会自动换行，最后一个字孤零零掉到第二行，很难看。\n2. 现在带台号的频道统一排成两行：上面一行小字是台号（CCTV-12），下面一行大字是频道名（社会与法），整齐又清楚。\n3. 卫视和其他频道保持一行，其他都没动。",
   "size": 63132,
-  "sha256": "a5656a9463f9f3f13df6bf7c76bde7ac2639d61203c8910bc137dc383654aad8",
+  "sha256": "6d3d2a5f7358b6c90e61b50c2e6f0c50f0e1ddb7a2eb62a3a5c3508494835088",
   "apks": [
-    "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.11.apk",
-    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.11/lingguang-tv-1.11.apk",
-    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.11/lingguang-tv-1.11.apk",
-    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.11/lingguang-tv-1.11.apk",
-    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.11/lingguang-tv-1.11.apk",
-    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.11/lingguang-tv-1.11.apk"
+    "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.12.apk",
+    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.12/lingguang-tv-1.12.apk",
+    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.12/lingguang-tv-1.12.apk",
+    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.12/lingguang-tv-1.12.apk",
+    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.12/lingguang-tv-1.12.apk",
+    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.12/lingguang-tv-1.12.apk"
   ],
   "page": "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases"
 }
