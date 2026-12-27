@@ -1,15 +1,15 @@
 {
- "version": "1.22",
- "notes": "点播搜索不会再一直转圈了，连不上会直接说清楚\n1. 点播搜索改成几个片源一起找，最多等 9 秒：搜到就出结果，搜不到或连不上就直接告诉你，还给一个「重试」按钮，不会再一直卡在「正在加载…」。\n2. 搜索时红果短剧和采集站一起找：在红果短剧那一栏搜不到，也会去采集站找；反过来也一样。\n3. 换掉两个经常连不上的采集站，补上「金鹰资源」「红牛资源」，现在一共 5 个片源一起找。\n4. 红果短剧的请求也加了超时，最多等十几秒就放弃，不会再干等一两分钟。\n5. 加载超过 14 秒（分类页 20 秒）还没结果，会自动显示提示和「重试」按钮。\n6. 电视上点播页顶部要是没有「红果短剧」这一栏，说明装的还是 1.19 及以前的老版本，装上这个包就对了。",
- "size": 14564091,
- "sha256": "84fa2b36b074382c3beccbc559fc4f9cf5256c082a03e7cb52031b7d69392e52",
+ "version": "1.23",
+ "notes": "网速慢、缓冲不过来时，会自己挑更省流的线路，还会提前把后面的片子下好\n1. 点播（电视剧、电影）：改成同时开 3 个连接，提前把后面两段片子下好。片源一条连接只给一百多 KB/s，多开几个连接一起下速度能翻两三倍，缓冲就跟得上了。\n2. 点播卡住超过 12 秒，会自动换一条线路接着播，不用你动手；一集最多换 2 次，要是线路都慢，就继续慢慢缓冲，不会直接报错退出。\n3. 换线路时会记住看到哪儿了，从原来的位置接着看，不用从头再播一遍。\n4. 直播：挑线路时优先选省流、码率低的（更容易带动），不再一味挑高清；都不顺畅时也会选最省流的那条。\n5. 挑直播线路多给 1 秒时间，网络慢时不会把本来能用的线路误判成坏的。",
+ "size": 14564090,
+ "sha256": "c730f4f7021596f6204ff0084b670e56c2fee3dfdb6ee254acd96bb8e3f74eab",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.22.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.22/lingguang-tv-1.22.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.22/lingguang-tv-1.22.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.22/lingguang-tv-1.22.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.22.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.22.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.23.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.23/lingguang-tv-1.23.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.23/lingguang-tv-1.23.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.23/lingguang-tv-1.23.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.23.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.23.apk"
  ],
  "page": "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases"
 }
