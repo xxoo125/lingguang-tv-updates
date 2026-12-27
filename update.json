@@ -1,15 +1,15 @@
 {
- "version": "1.20",
- "notes": "点播里加了红果短剧\n1. 打开点播，最前面多了「红果短剧」，点进去就是它的推荐流，能一页页往下翻。\n2. 在红果里也能搜剧名，点进剧集选一集，放完自动接着下一集。\n3. 红果的片子是加密的，播放前会先自动下载、解密，第一次放要多等几秒（画面上有进度）；放过的集数会留着，再看不重新下。\n4. 红果要是看不了，会自动去原来的采集站找同名的剧接着放。\n5. 原来那 4 家采集站都还在，点顶上的分类就能切过去。\n6. 已经装了 1.19 的，打开就会提示升级到 1.20。",
- "size": 14555819,
- "sha256": "e1c2ec364fa5dad57fba49253d82ef4963bfb499990c0e7a93802fc0c9b7b1ab",
+ "version": "1.21",
+ "notes": "右上角多了「设置」，界面会按屏幕大小自动缩放\n1. 频道列表右上角新增「设置」：能检查更新、开关自动检查更新、清点播缓存。\n2. 界面会按屏幕大小自动缩放：拿手机测试时不会再大得撑满屏，电视上还是原来的样子。\n3. 红果短剧的列表现在带上封面图了。\n4. 修了播放红果短剧时可能重复下载、开头多等一会儿的问题。\n5. 采集站搜不到时，会自动再去红果短剧找同名的剧。\n6. 已经装了 1.20 的，打开就会提示升级到 1.21。",
+ "size": 14564090,
+ "sha256": "2613743adf4f4c1edf794fc4679119063ea07880389cccefacbdcdb39db751b3",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.20.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.20/lingguang-tv-1.20.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.20/lingguang-tv-1.20.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.20/lingguang-tv-1.20.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.20.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.20.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.21.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.21/lingguang-tv-1.21.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.21/lingguang-tv-1.21.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.21/lingguang-tv-1.21.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.21.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.21.apk"
  ],
  "page": "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases"
 }
