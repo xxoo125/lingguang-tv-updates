@@ -1,15 +1,15 @@
 {
- "version": "1.17",
- "notes": "修了点播里「点了都放不了」的问题，现在点开就能播\n1. 播的时候先让电视自己转一手再交给播放器，片源那边挑设备、挑证书的毛病都绕过去了。\n2. 播放列表里的相对地址、换域名也顺手处理好了，不会再因为地址拼不全放不出来。\n3. 还是放不了的时候，自动换线路，再自动去别的片源找同一部片子。\n4. 卡住不动的话，20 秒会自己换下一条，不会一直转圈。\n5. 真放不了会直接说原因（片源连不上 / 片源不给放 403 / 播放器播不了），按返回键退出。\n6. 有的线路给的是网页分享地址，这种播不了的线路已经自动挑掉。\n7. 直播部分没有动。\n8. 已经装了 1.16 的，打开就会提示升级到 1.17。",
- "size": 100439,
- "sha256": "190646fce06174317e456becc356b09adf553593e64710d125a60cd01c438189",
+ "version": "1.18",
+ "notes": "点播里每部片子都加上封面了\n1. 点播列表里的片子换成带海报的卡片：上面是封面，下面写片名，右下角角标写更新到第几集。\n2. 片源没给海报的，用片名第一个字顶个位，不会出现空白格子。\n3. 点进详情页，右边也有一张竖版大海报。\n4. 封面看过一次就存在电视里，下次打开不用再等，翻页也更顺。\n5. 直播部分没有动。\n6. 已经装了 1.17 的，打开就会提示升级到 1.18。",
+ "size": 108854,
+ "sha256": "d0bbc37fd84a4e5bee877adf491bc035ecc473a0b8eab93ea937b4a9ea998bd1",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.17.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.17/lingguang-tv-1.17.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.17/lingguang-tv-1.17.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.17/lingguang-tv-1.17.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.17.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.17.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.18.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.18/lingguang-tv-1.18.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.18/lingguang-tv-1.18.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.18/lingguang-tv-1.18.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.18.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.18.apk"
  ],
  "page": "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases"
 }
