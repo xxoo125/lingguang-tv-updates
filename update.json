@@ -1,15 +1,15 @@
 {
-  "version": "1.12",
-  "notes": "修了频道卡片上的一个小毛病：\n1. 像「CCTV-12 社会与法」这种名字，以前会自动换行，最后一个字孤零零掉到第二行，很难看。\n2. 现在带台号的频道统一排成两行：上面一行小字是台号（CCTV-12），下面一行大字是频道名（社会与法），整齐又清楚。\n3. 卫视和其他频道保持一行，其他都没动。",
-  "size": 63132,
-  "sha256": "6d3d2a5f7358b6c90e61b50c2e6f0c50f0e1ddb7a2eb62a3a5c3508494835088",
+  "version": "1.13",
+  "notes": "看直播时按确定键，现在会弹出频道目录：\n1. 所有频道一屏列出来，方向键挑，按确定直接换过去，不用一个台一个台翻。\n2. 正在看的台有蓝框标着；按返回键或菜单键关掉目录，画面不中断。\n3. 原来确定键的换线路功能没丢——现在改成按住确定键不放来换线路。",
+  "size": 67300,
+  "sha256": "fed60beac86d0d551cf44897096b99a9284412745fad0682e1c323cd4bc646e7",
   "apks": [
-    "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.12.apk",
-    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.12/lingguang-tv-1.12.apk",
-    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.12/lingguang-tv-1.12.apk",
-    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.12/lingguang-tv-1.12.apk",
-    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.12/lingguang-tv-1.12.apk",
-    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.12/lingguang-tv-1.12.apk"
+    "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.13.apk",
+    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.13/lingguang-tv-1.13.apk",
+    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.13/lingguang-tv-1.13.apk",
+    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.13/lingguang-tv-1.13.apk",
+    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.13/lingguang-tv-1.13.apk",
+    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.13/lingguang-tv-1.13.apk"
   ],
   "page": "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases"
 }
