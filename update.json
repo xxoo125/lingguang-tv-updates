@@ -1,0 +1,11 @@
+{
+  "version": "1.5",
+  "notes": "这次修的是「收不到更新提示」。\n\n以前只有刚打开应用那一瞬间才会去问一次，而且走的是 GitHub 接口，国内经常连不上，连不上也不吭声，看着就像没推送。\n\n现在改成：\n- 每次回到主界面都会顺手看一眼有没有新版（隔几分钟才问一次，不费流量）；\n- 更新地址准备了好几条线路，哪条通用哪条；\n- 下载安装包也会自动换线路；\n- 按菜单键手动检查时，网络不通会直接告诉你「检查更新失败」，不再假装已经是最新版本。\n\n已经装了 1.3 或 1.4 的，装这一次之后，后面的更新就能收到了。",
+  "apks": [
+    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.5/lingguang-tv-1.5.apk",
+    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.5/lingguang-tv-1.5.apk",
+    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.5/lingguang-tv-1.5.apk",
+    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.5/lingguang-tv-1.5.apk",
+    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.5/lingguang-tv-1.5.apk"
+  ]
+}
