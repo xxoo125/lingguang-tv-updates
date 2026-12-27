@@ -2,7 +2,7 @@
  "version": "1.16",
  "notes": "新增了点播：电视剧、电影、综艺、动漫、短剧都能看了\n1. 直播页面右上角多了个「点播」按钮，点一下就进点播。\n2. 进去先选大类（电影、连续剧、综艺、动漫…），再选下面的小类（动作片、国产剧…）；也可以点右上角「搜索」直接搜片名。\n3. 点开一部片子，能看到简介、换线路、选第几集；看过的会记住看到第几集、看到哪儿，下次点开就是「继续播放」。\n4. 看的时候：左右键快退/快进15秒，确定键暂停，上键选集，返回键退出；一集播完自动放下一集。\n5. 这条线路放不了会自动换下一条线路。\n6. 直播部分没有动。\n7. 已经装了 1.15 的，打开就会提示升级到 1.16。",
  "size": 96345,
- "sha256": "57e2d32da66adefd10ca793aba439ea5eb856eddb57be46c5974b688aab68842",
+ "sha256": "38e7553bd00f06c47101ff0e92309d56a5b9dfd84ef927ae0deecf1cbedde839",
  "apks": [
   "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.16.apk",
   "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.16/lingguang-tv-1.16.apk",
