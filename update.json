@@ -1,15 +1,15 @@
 {
-  "version": "1.7",
-  "notes": "这次修的是央视：有画面没声音、有的台打不开。\n1. 央视各台（CCTV-1 到 CCTV-17，加上 4K、8K）换了一批能出声的直播线路，每台都留了好几条备用。\n2. 播放器开播前会先看一眼声音：没声音的、或者这台设备放不出这种声音格式的线路，直接跳过换下一个，不会再出现只有画面没声音。\n3. 已经装了 1.6 的，打开就会提示升级到 1.7。",
+  "version": "1.8",
+  "notes": "这次改的是线路怎么选，让台播得顺一些。\n1. 进一个台的时候，先把几条备用线路一起测一下，谁反应最快就用谁。\n2. 播着播着画面卡住不动超过几秒，会自动换下一条线路。\n3. 都试完了还没播起来，按确定键会重新挑一遍线路。",
   "size": 54300,
-  "sha256": "2176f7444e4cb15c8c2bf4023cd2e5892382db09e8b4988a11f0ac28a750fbcb",
+  "sha256": "b1876797e78e02550e7d9d1a854455b56c9fe7cb1946f5f2141f755c1d436d96",
   "apks": [
-    "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.7.apk",
-    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.7/lingguang-tv-1.7.apk",
-    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.7/lingguang-tv-1.7.apk",
-    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.7/lingguang-tv-1.7.apk",
-    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.7/lingguang-tv-1.7.apk",
-    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.7/lingguang-tv-1.7.apk"
+    "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.8.apk",
+    "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.8/lingguang-tv-1.8.apk",
+    "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.8/lingguang-tv-1.8.apk",
+    "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.8/lingguang-tv-1.8.apk",
+    "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.8/lingguang-tv-1.8.apk",
+    "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@v1.8/lingguang-tv-1.8.apk"
   ],
   "page": "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases"
 }
