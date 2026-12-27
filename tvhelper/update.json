@@ -1,0 +1,15 @@
+{
+ "version": "2.1",
+ "notes": "新增自动检查更新：以后出新版，打开软件就会弹窗提示，点一下就能下载安装，不用再手动传安装包。\n1. 打开软件或切回前台时自动检查一次更新，有新版本会弹窗显示版本号和更新内容，可选「立即更新」或「稍后」。\n2. 设置页新增「检查更新」入口，点一下就能手动检查，会明确提示「已是最新」或「检查失败」。\n3. 下载完自动调起系统安装；第一次会提示允许「安装未知应用」，打开一次就行。\n4. 同一版本点了「稍后」，12 小时内不会再重复弹窗打扰。",
+ "size": 132208,
+ "sha256": "23fbacb064f36609b8cf0eda40bb80f5698263b0589eeaf8dfc519b7e96c21d9",
+ "apks": [
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-2.1.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-2.1.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-2.1.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-2.1.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-2.1.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-2.1.apk"
+ ],
+ "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
+}
