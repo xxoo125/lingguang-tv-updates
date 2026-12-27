@@ -1,15 +1,15 @@
 {
- "version": "1.21",
- "notes": "右上角多了「设置」，界面会按屏幕大小自动缩放\n1. 频道列表右上角新增「设置」：能检查更新、开关自动检查更新、清点播缓存。\n2. 界面会按屏幕大小自动缩放：拿手机测试时不会再大得撑满屏，电视上还是原来的样子。\n3. 红果短剧的列表现在带上封面图了。\n4. 修了播放红果短剧时可能重复下载、开头多等一会儿的问题。\n5. 采集站搜不到时，会自动再去红果短剧找同名的剧。\n6. 已经装了 1.20 的，打开就会提示升级到 1.21。",
- "size": 14564090,
- "sha256": "2613743adf4f4c1edf794fc4679119063ea07880389cccefacbdcdb39db751b3",
+ "version": "1.22",
+ "notes": "点播搜索不会再一直转圈了，连不上会直接说清楚\n1. 点播搜索改成几个片源一起找，最多等 9 秒：搜到就出结果，搜不到或连不上就直接告诉你，还给一个「重试」按钮，不会再一直卡在「正在加载…」。\n2. 搜索时红果短剧和采集站一起找：在红果短剧那一栏搜不到，也会去采集站找；反过来也一样。\n3. 换掉两个经常连不上的采集站，补上「金鹰资源」「红牛资源」，现在一共 5 个片源一起找。\n4. 红果短剧的请求也加了超时，最多等十几秒就放弃，不会再干等一两分钟。\n5. 加载超过 14 秒（分类页 20 秒）还没结果，会自动显示提示和「重试」按钮。\n6. 电视上点播页顶部要是没有「红果短剧」这一栏，说明装的还是 1.19 及以前的老版本，装上这个包就对了。",
+ "size": 14564091,
+ "sha256": "84fa2b36b074382c3beccbc559fc4f9cf5256c082a03e7cb52031b7d69392e52",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.21.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.21/lingguang-tv-1.21.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.21/lingguang-tv-1.21.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.21/lingguang-tv-1.21.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.21.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.21.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/lingguang-tv-1.22.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.22/lingguang-tv-1.22.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.22/lingguang-tv-1.22.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/v1.22/lingguang-tv-1.22.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.22.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/lingguang-tv-1.22.apk"
  ],
  "page": "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases"
 }
