@@ -1,15 +1,13 @@
 {
- "version": "3.25",
- "notes": "首页更清爽：\n1. 首页快捷去掉了「截取电视画面」。\n2. 「启动桌面守护」「停止桌面守护」「字体大小」也收进「电视桌面」页了，一页搞定装桌面、换默认、桌面守护和调字号。\n3. 首页只剩 9 个常用入口，看着不挤。",
- "size": 16800344,
- "sha256": "aaaf9db104ca4485a8383099f28f7b77a1d376be7f15177c1eb9bffa05a75045",
+ "version": "3.27",
+ "notes": "电视桌面页又加回了灵光桌面，现在一共 3 个桌面：\n1. Halo TV、Aerial 各有标准版、守护版、轻量版三个版本，按电视新旧挑一个就行；灵光桌面只有一个版本，不用挑。\n2. 安装后可选「仅安装 / 设为默认桌面 / 开启守护」，点一下「安装并配置」就全弄好。\n3. 页面下面还能看当前默认桌面、停桌面守护、调电视字号。\n4. 首页快捷的「电视桌面」点进来就是新页面。",
+ "size": 36167212,
+ "sha256": "74ee7f6092cd742c6c60b25886fc74b3f3abbdea724776267b562b6c05830149",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.25.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.25.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.25.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.25.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.25.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.25.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.27.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.27/tvhelper-3.27.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.27/tvhelper-3.27.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.27/tvhelper-3.27.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
