@@ -1,15 +1,15 @@
 {
- "version": "3.9",
- "notes": "修好 3.8 的一个毛病：进「桌面与体检」后标签下面一片空白、内容不显示（3.7 分标签时漏了把内容挂上去，这次补上了）。\n现在四个标签（桌面与守护 / 字体大小 / 自启管理 / 通道体检）点哪个就显示哪一块内容，进来默认是「桌面与守护」。\n手机调电视字号、桌面守护、自启管理、通道体检、安装灵光桌面都在，功能没变。",
- "size": 202498,
- "sha256": "9e1f82099d40a074d536655905763ec1a4e7f494c33b7ba63e0a94bdb73ff881",
+ "version": "3.10",
+ "notes": "桌面守护、字体大小、自启管理、通道体检这四样，不再合成一个「桌面与体检」入口，首页和设置里都各占一行，点哪个直接进哪块：\n1. 桌面与守护：装灵光桌面、设为默认、后台守着不被原厂桌面抢回。\n2. 字体大小：手机上给电视调字号（标准 / 大 / 特大 / 超大）。\n3. 自启管理：列出开机自启的电视应用，逐个禁止或恢复。\n4. 通道体检：6 条传输通道一次测完，不通的标红。\n另外修好 3.8 进页面一片空白的问题（内容没挂上），现在点进去内容正常显示。",
+ "size": 202496,
+ "sha256": "1dbf2a5a14316693dba32e6579068e7dff2240defe2048fd9f6757a9bc9eb103",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.9.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.9.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.9.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.9.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.9.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.9.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.10.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.10.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.10.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.10.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.10.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.10.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
