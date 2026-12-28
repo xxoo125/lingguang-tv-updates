@@ -1,15 +1,15 @@
 {
- "version": "3.17",
- "notes": "照口袋TV助手的布局改回来：\n1. 底部导航改成 首页 / 设备中心 / 设置，设备中心独立成页，左上角不再有返回箭头。\n2. 快捷功能回到首页，改成两列宫格排，装桌面、装应用、遥控、应用管理、截屏、桌面守护、字体、自启、体检、远程协助、ADB 教程都在首页一眼点到。\n3. 设置页保持分组不变，只管设置，不再放快捷功能。",
- "size": 219024,
- "sha256": "ccc1d0b722ae457c024d212cd047415193c58e3b235e7eef839d91a31347087d",
+ "version": "3.18",
+ "notes": "照口袋TV助手把三页又改了一轮：\n1. 首页：连接卡文案改成「还没有连接电视 / 手机和电视保持同一个 Wi-Fi」，提示「找不到 IP？点「自动查找」，手机和电视连同一个 Wi-Fi 就行」；快捷功能改成单列列表（彩色图标 + 标题 + 副标题 + 箭头），一行一个更好点。\n2. 设备中心：改成白卡显示电视名称和在线状态（没连时显示「还没有连接电视」和提示条），下面「遥控与工具」4 个入口（遥控器、截图、开启 ADB、Shell）和「应用与文件」4 个入口（应用管理、文件管理、本机应用、系统日志）；点电视名称看设备信息，点在线状态可以重启/关机。\n3. 设置：连接偏好不再嵌输入框，改成 4 行列表，行里直接显示当前值（端口、连接超时、命令超时、扫描网段），点一下弹窗修改、保存即生效，去掉「保存设置」按钮。",
+ "size": 223197,
+ "sha256": "ea8bdbab8eed6e6c23b142f81c328c0cb60f18db4e6388c6009a06d2c8640bca",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.17.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.17.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.17.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.17.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.17.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.17.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.18.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.18.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.18.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.18.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.18.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.18.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
