@@ -1,15 +1,15 @@
 {
- "version": "3.22",
- "notes": "新增「安装 MarcoTV 桌面」：\n1. 首页快捷入口和「装电视桌面」里都能一键把 MarcoTV 装到电视上，安装包已带在手机里，不用联网下载。\n2. 装好后电视上就有两个桌面（灵光桌面 + MarcoTV），到「设为默认桌面」里点一下就能互相切换。\n3. 安装 MarcoTV 不会自动改掉你现在的默认桌面，想换哪个自己选。",
- "size": 1845714,
- "sha256": "4f1d9072695776bd88387d15231fe1365a504c13b9a6b9a6fa132595dddf814a",
+ "version": "3.23",
+ "notes": "新增「装小草助手」：\n1. 内置小草助手（7MB 左右），首页快捷列表点「安装小草助手」，或进「装小草助手」页一键装到电视，不用手机再下载。\n2. TCL、海信、小米、雷鸟的电视点第一个（品牌适配版），其他品牌电视点「通用版」。\n3. 装好后在电视上打开小草助手，输入四位口令码或搜索就能下应用。",
+ "size": 16800344,
+ "sha256": "c3f7954b7f0a2834ffb0b3f1010f7455e9a10fd2b6df5a6cc479877012197bda",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.22.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.22.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.22.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.22.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.22.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.22.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.23.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.23.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.23.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.23.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.23.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.23.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
