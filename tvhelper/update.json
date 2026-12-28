@@ -1,15 +1,15 @@
 {
- "version": "3.8",
- "notes": "「桌面与体检」新增第 2 个标签「字体大小」，在手机上就能调电视的字号：\n1. 四档可选：标准、大、特大、超大，点一下电视系统字号就变，直播频道名、点播标题、灵光桌面和其他应用的字一起跟着变大。\n2. 会显示电视当前的字号，当前这一档高亮；改完有的电视按一下主页键或重启就完全生效。\n3. 标签顺序调成：桌面与守护 / 字体大小 / 自启管理 / 通道体检。\n3.7 的分页和 3.6 的三件套都保留不变。",
- "size": 202499,
- "sha256": "6c27c03f6064eaa6b81694cc76d99d96f11baacba7d759ec0336e4336a5e4405",
+ "version": "3.9",
+ "notes": "修好 3.8 的一个毛病：进「桌面与体检」后标签下面一片空白、内容不显示（3.7 分标签时漏了把内容挂上去，这次补上了）。\n现在四个标签（桌面与守护 / 字体大小 / 自启管理 / 通道体检）点哪个就显示哪一块内容，进来默认是「桌面与守护」。\n手机调电视字号、桌面守护、自启管理、通道体检、安装灵光桌面都在，功能没变。",
+ "size": 202498,
+ "sha256": "9e1f82099d40a074d536655905763ec1a4e7f494c33b7ba63e0a94bdb73ff881",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.8.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.8.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.8.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.8.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.8.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.8.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.9.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.9.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.9.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.9.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.9.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.9.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
