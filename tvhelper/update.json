@@ -1,15 +1,15 @@
 {
- "version": "3.13",
- "notes": "首页快捷功能里，「安装灵光桌面」挪到第一个，一进来就能看见。\n其余不变：每个功能点进去只显示它自己，不再把几个挤在一页里。",
- "size": 206592,
- "sha256": "e6cc74c87d3a7cf242c53b2a2e5d94bb78d6b3207b9bfc3f280dcc8948d526b5",
+ "version": "3.14",
+ "notes": "灵光桌面升到 1.1，加上了几样新东西（手机更新后，去「安装灵光桌面」再点一次就推到电视）：\n1. 天气：顶部显示城市、天气和温度，半小时自动刷新。\n2. 换壁纸：菜单键打开，6 套配色，含纯黑省电。\n3. 自定义排序：长按 OK 可置顶、上移、下移。\n4. 文件夹：长按应用放进「影音 / 游戏 / 工具 / 儿童 / 其他」，桌面显示文件夹卡片。\n5. 隐藏应用：长按可隐藏，菜单键里能一键恢复；也能恢复默认排序。",
+ "size": 214786,
+ "sha256": "609afd3ed4c2709ade930196a3dd961b3f1182cecfee36449285b2cc6ebb2648",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.13.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.13.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.13.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.13.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.13.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.13.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.14.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.14.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.14.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.14.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.14.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.14.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
