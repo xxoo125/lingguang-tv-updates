@@ -1,15 +1,15 @@
 {
- "version": "2.3",
- "notes": "教程页按品牌重做了：\n1. 之前各品牌的步骤基本写成一个样，这次按各家真实入口分开写：小米/红米、TCL/雷鸟、海信/VIDDA、创维/酷开、长虹、康佳、华为/荣耀、索尼，另加「其他安卓电视」和 LG/三星说明。\n2. 每个品牌都标了关键动作：TCL 在本机信息页按上下左右、海信输 0532 进工厂模式、创维按上上下下左右左右、长虹按 0816、康佳输 2008、小米在账号与安全里开 ADB 调试。\n3. 顺手写了各家容易踩的坑：小米重启后 ADB 会关、TCL 有些机型开关会隐藏、海信改 M 模式后投屏可能不正常、康佳输 2008 要快。\n4. 卡片标题下面直接写出这个品牌的关键方法，不用点开也能先扫一眼。",
- "size": 132210,
- "sha256": "eb5466d2d52274aec7d0c4e3a647df83302d77cfe71c94a99bc7e8df62bd6bf6",
+ "version": "3.0",
+ "notes": "现在要激活才能用了：\n1. 第一次打开会显示这台手机的设备码，把设备码发给作者换激活码，粘贴填上就激活，一台手机一个码。\n2. 激活码绑手机：换手机或者恢复出厂设置后设备码会变，需要重新换一个码。\n3. 设置页里也能看到、复制本机设备码，方便发给作者。\n4. 激活后其他功能照常用：按品牌重做的 ADB 教程、推送更新、遥控、装应用都在。",
+ "size": 140477,
+ "sha256": "f04c932de4dd149ec3aff33d79020e812714da60bae4c728f8dbf3c9669b7dfe",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-2.3.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-2.3.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-2.3.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-2.3.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-2.3.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-2.3.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.0.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.0.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.0.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.0.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.0.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.0.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
