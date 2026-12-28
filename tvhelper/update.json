@@ -1,15 +1,15 @@
 {
- "version": "3.15",
- "notes": "灵光桌面修到 1.2，改了几处使用上的毛病（手机更新到 3.15 后，去「安装灵光桌面」再点一次就推到电视）：\n1. 从应用返回桌面时，不再跳回第一排，原来停在哪还在哪。\n2. 弹窗菜单打开时，遥控器方向键不会再跑到后面去选中桌面图标。\n3. 关掉二级菜单（比如换壁纸点取消），焦点回到刚才那个应用，不再乱跳。\n4. 长按 OK 弹出菜单后松手，不会误点到菜单第一项。\n5. 天气没有文字描述时少了个多余空格。",
- "size": 214784,
- "sha256": "021492cd81211fd6f8baf8dc8062f812b0033be2e6f8be2062cd08e821ed8c2e",
+ "version": "3.16",
+ "notes": "照口袋TV助手把「快捷功能」和「设置」分开了：\n1. 底部导航改成 首页 / 快捷功能 / 设置。原来首页那一长串常用功能全搬进「快捷功能」，两列宫格排好，装桌面、遥控、截屏、体检都在这一页。\n2. 首页只留连接和调试日志，干净了；「应用管理」也收进快捷功能里，页面左上角能返回。\n3. 设置页只管设置，分成三组：\n   连接偏好：默认端口、连接超时、命令超时（新增，默认 30 秒，按键、查桌面这类普通命令按它等，装应用会自动放宽）、扫描网段（新增，留空就跟着手机当前 Wi-Fi 走，也能手填 192.168.31.0/24 指定）。\n   维护：检查更新、诊断日志（能查看、复制、清空）、清理最近设备。\n   关于：本机设备码、激活码生成器、版本。\n4. 设置里重复的快捷功能入口全删了，功能只在快捷功能里找，设置里不重复。",
+ "size": 219023,
+ "sha256": "c441e5738dfa8670c9d5b36b4abbe41a183d968d304e866a09dad962995031dc",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.15.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.15.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.15.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.15.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.15.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.15.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.16.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.16.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.16.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.16.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.16.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.16.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
