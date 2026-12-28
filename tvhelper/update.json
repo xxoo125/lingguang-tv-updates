@@ -1,15 +1,15 @@
 {
- "version": "3.5",
- "notes": "修好了回不去首页的毛病：\n1. 在「设备中心」点进「遥控器」或「教程」之后，以前返回会在这两页之间来回打转、回不到首页，现在返回能正常退回设备中心，再退一步就回首页。\n2. 顺手把页面返回逻辑整体改稳了，别的入口也不会再出现退不出去的情况。\n3. 3.4 新增的「远程协助」（首页和设置里都有入口：请人看屏幕、代点手机）保留不变；3.3 去黑框、3.2 按品牌教程、3.1 激活码生成器也都不变。",
- "size": 173687,
- "sha256": "15a9ed7b66783e6f8c07ea8ee40fa33fb182eaa21eb54831873e1664367311b3",
+ "version": "3.6",
+ "notes": "新增「桌面与体检」三件套（首页和设置里都能进）：\n1. 传输通道体检：一次把 Shell、包管理、截屏、按键、文件读写、无障碍 6 条通道全测一遍，不通的标红，一眼看出问题卡在哪。\n2. TV 桌面与守护：自带「灵光桌面」，点一下就装到电视并设成默认桌面；还能开桌面守护，手机后台每十几秒看一眼，被原厂桌面抢回去就自动改回。部分品牌（TCL、创维等）系统会拦，会提示去电视设置手动选一次。\n3. 自启管理：读出电视上会开机自启的第三方应用，逐个禁止或恢复，禁止记录本地记着。\n另外 3.5 的返回修复、3.4 的远程协助都还在。",
+ "size": 198400,
+ "sha256": "e2e89d8e0364c33689d586518338e98f18749d15152c1eef16d1d5b47ffbfcf3",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.5.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.5.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.5.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.5.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.5.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.5.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.6.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.6.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.6.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.6.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.6.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.6.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
