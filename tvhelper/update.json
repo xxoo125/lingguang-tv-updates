@@ -1,15 +1,15 @@
 {
- "version": "3.12",
- "notes": "打开哪个功能就只显示哪个功能，不再把几个挤在一页里：\n1. 装灵光桌面\n2. 设为默认桌面\n3. 启动桌面守护\n4. 停止桌面守护\n5. 字体大小\n6. 自启管理\n7. 通道体检\n首页和设置里点哪一行就进对应的单独页面，页面上只有它自己，看完点左上角返回。",
+ "version": "3.13",
+ "notes": "首页快捷功能里，「安装灵光桌面」挪到第一个，一进来就能看见。\n其余不变：每个功能点进去只显示它自己，不再把几个挤在一页里。",
  "size": 206592,
- "sha256": "67134a0a99ddb5cbfa5ed2cc8dca1e31208e27562a256074599d966fa46dd1dc",
+ "sha256": "e6cc74c87d3a7cf242c53b2a2e5d94bb78d6b3207b9bfc3f280dcc8948d526b5",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.12.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.12.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.12.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.12.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.12.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.12.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.13.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.13.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.13.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.13.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.13.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.13.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
