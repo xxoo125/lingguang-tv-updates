@@ -1,13 +1,13 @@
 {
- "version": "3.30",
- "notes": "照着口袋助手又对了一遍，这次改了四处：\n1.「助手推荐应用」改名「推荐应用」，页里那张「电视桌面」卡片去掉了（桌面本来就有单独页签）。\n2.「电视精简」换成口袋助手那种「扫描结果」：顶部先看总数和建议删 / 可删 / 锁定三档数量，点标签切到每一档，点整行勾选，底部「精简选中」；没连上会提示「扫描失败：未连接设备」并给「重新扫描」按钮。\n3.「恢复已卸载的应用」改成勾选式：点整行勾选（或点「全选」），再点「恢复选中」把选中的挨个装回；删错了也能只挑一个装回，不用一股脑全恢复。\n4.「桌面管理」也照口袋助手来：顶部加了换桌面的风险提示；「当前默认桌面」旁边是「重新检测」和「一键还原」；「电视上的桌面」每行只留「设为默认」和「停用 / 启用」；停用过的桌面记在「已停用的桌面记录」里，能单个还原，也能一键还原并把原桌面设回去；卸载系统桌面那个按钮去掉了。",
+ "version": "3.31",
+ "notes": "这次让电视自己开机就进千寻，不用手机常开：\n1. 灵光桌面新增「开机自动打开」：在「安装TV桌面」里把灵光桌面更新安装，再到「桌面管理」把它设为默认桌面；然后在电视上按遥控器菜单键，选「开机自动打开」→ 挑「千寻」，重启电视就会直接进千寻直播。\n2. 每次开机只拉一次，千寻按返回键就回到灵光桌面；平时回到桌面不会反复弹出来，想关掉在同一个菜单里选「不开，开机就停在桌面」。\n3. 长按灵光桌面上的应用图标，也能直接把它设为开机自动打开。",
  "size": 36191858,
- "sha256": "e2d1c0e68bbd25fc05eb68ad1f83fb6078ace4560b947afed0892885a6883961",
+ "sha256": "aebc35536ebbbe2ee21fb617bbc13101e1a53e152f100fc927344dbdddf6b9ee",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.30.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.30/tvhelper-3.30.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.30/tvhelper-3.30.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.30/tvhelper-3.30.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.31.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.31/tvhelper-3.31.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.31/tvhelper-3.31.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.31/tvhelper-3.31.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
