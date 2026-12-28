@@ -1,15 +1,15 @@
 {
- "version": "3.0",
- "notes": "现在要激活才能用了：\n1. 第一次打开会显示这台手机的设备码，把设备码发给作者换激活码，粘贴填上就激活，一台手机一个码。\n2. 激活码绑手机：换手机或者恢复出厂设置后设备码会变，需要重新换一个码。\n3. 设置页里也能看到、复制本机设备码，方便发给作者。\n4. 激活后其他功能照常用：按品牌重做的 ADB 教程、推送更新、遥控、装应用都在。",
- "size": 140477,
- "sha256": "f04c932de4dd149ec3aff33d79020e812714da60bae4c728f8dbf3c9669b7dfe",
+ "version": "3.1",
+ "notes": "激活码生成器做进软件里了：\n1. 主端那台手机升级后，设置页会多出「激活码生成器」：输入对方的 16 位设备码，点一下就出激活码，能一键复制整段（设备码 + 激活码）发给对方。\n2. 这个入口只有主端那台手机看得到；私钥用主端设备码加密保存，装到别的手机上解不开、也出不了码。\n3. 之前那个离线生成器网页还能继续备用。\n4. 激活、更新、教程、遥控、装应用这些都不变。",
+ "size": 144644,
+ "sha256": "e95c91f0b3d4e47022575578594c953eae30e53480fd12bdc4b4eee9d83f8fb5",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.0.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.0.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.0.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.0.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.0.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.0.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.1.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.1.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.1.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.1.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.1.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.1.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
