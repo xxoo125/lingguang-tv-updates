@@ -1,15 +1,15 @@
 {
- "version": "3.18",
- "notes": "照口袋TV助手把三页又改了一轮：\n1. 首页：连接卡文案改成「还没有连接电视 / 手机和电视保持同一个 Wi-Fi」，提示「找不到 IP？点「自动查找」，手机和电视连同一个 Wi-Fi 就行」；快捷功能改成单列列表（彩色图标 + 标题 + 副标题 + 箭头），一行一个更好点。\n2. 设备中心：改成白卡显示电视名称和在线状态（没连时显示「还没有连接电视」和提示条），下面「遥控与工具」4 个入口（遥控器、截图、开启 ADB、Shell）和「应用与文件」4 个入口（应用管理、文件管理、本机应用、系统日志）；点电视名称看设备信息，点在线状态可以重启/关机。\n3. 设置：连接偏好不再嵌输入框，改成 4 行列表，行里直接显示当前值（端口、连接超时、命令超时、扫描网段），点一下弹窗修改、保存即生效，去掉「保存设置」按钮。",
- "size": 223197,
- "sha256": "ea8bdbab8eed6e6c23b142f81c328c0cb60f18db4e6388c6009a06d2c8640bca",
+ "version": "3.19",
+ "notes": "新增「安装包管理」：\n1. 设置 → 维护 → 安装包管理，能看到手机里下载好的 .apk（下载的、浏览器下的、推送选择的都在）。\n2. 点一个安装包，可以「安装到手机」「装到电视」「分享」或「删除」；每个包里还显示大小、时间，能识别出应用名。\n3. 第一次进去会让你开启文件访问权限，只用来找 .apk 文件，不动别的文件。",
+ "size": 231523,
+ "sha256": "561c4893191866dff050654cf10a971f3553af569cf5312f34f0466d50683391",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.18.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.18.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.18.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.18.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.18.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.18.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.19.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.19.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.19.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.19.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.19.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.19.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
