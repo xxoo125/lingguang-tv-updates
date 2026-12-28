@@ -1,15 +1,15 @@
 {
- "version": "3.4",
- "notes": "新增「远程协助」：不会弄的时候，请人远程看你的手机屏幕、代你点。\n1. 首页和「设置」里都多了「远程协助」入口。\n2. 我要求助：点「开始共享屏幕」→ 按提示打开无障碍服务 → 把 8 位协助码念给对方，对方就能看到你的屏幕并帮你点。\n3. 我来帮人：输入对方协助码连上，就能看到对方屏幕，直接在画面上点、滑，还能点「返回 / 主页 / 最近任务」。\n4. 帮人时你也能看到对方连上电视的页面，缺哪一步、哪里点错了当场能指出来。\n5. 画面是加密传输的，协助码别随便发给外人；不用了点「停止协助」就断开了。\n6. 两端都要装 3.4 才能互相连；3.3 的去黑框、3.2 的按品牌教程、3.1 的激活码生成器都不变。",
- "size": 173688,
- "sha256": "3a59d4e3349b7fb7e6f4223e3846e9a6894958f970a9cf7c84f218f0d6caf441",
+ "version": "3.5",
+ "notes": "修好了回不去首页的毛病：\n1. 在「设备中心」点进「遥控器」或「教程」之后，以前返回会在这两页之间来回打转、回不到首页，现在返回能正常退回设备中心，再退一步就回首页。\n2. 顺手把页面返回逻辑整体改稳了，别的入口也不会再出现退不出去的情况。\n3. 3.4 新增的「远程协助」（首页和设置里都有入口：请人看屏幕、代点手机）保留不变；3.3 去黑框、3.2 按品牌教程、3.1 激活码生成器也都不变。",
+ "size": 173687,
+ "sha256": "15a9ed7b66783e6f8c07ea8ee40fa33fb182eaa21eb54831873e1664367311b3",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.4.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.4.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.4.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.4.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.4.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.4.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.5.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.5.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.5.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.5.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.5.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.5.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
