@@ -1,15 +1,15 @@
 {
- "version": "3.23",
- "notes": "新增「装小草助手」：\n1. 内置小草助手（7MB 左右），首页快捷列表点「安装小草助手」，或进「装小草助手」页一键装到电视，不用手机再下载。\n2. TCL、海信、小米、雷鸟的电视点第一个（品牌适配版），其他品牌电视点「通用版」。\n3. 装好后在电视上打开小草助手，输入四位口令码或搜索就能下应用。",
+ "version": "3.25",
+ "notes": "首页更清爽：\n1. 首页快捷去掉了「截取电视画面」。\n2. 「启动桌面守护」「停止桌面守护」「字体大小」也收进「电视桌面」页了，一页搞定装桌面、换默认、桌面守护和调字号。\n3. 首页只剩 9 个常用入口，看着不挤。",
  "size": 16800344,
- "sha256": "c3f7954b7f0a2834ffb0b3f1010f7455e9a10fd2b6df5a6cc479877012197bda",
+ "sha256": "aaaf9db104ca4485a8383099f28f7b77a1d376be7f15177c1eb9bffa05a75045",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.23.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.23.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.23.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.23.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.23.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.23.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.25.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.25.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.25.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.25.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.25.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.25.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
