@@ -1,15 +1,15 @@
 {
- "version": "3.3",
- "notes": "点按时的黑框闪动去掉了：\n1. 底部「首页 / 应用 / 设置」点的时候不再闪一下黑框。\n2. 应用页的「全部 / 用户应用 / 系统应用」筛选、刷新、启动、停用、卸载这些按钮，也都不再闪黑框。\n3. 顺手把整个应用里所有可点的卡片、按钮、列表行、对话框按钮的点击高亮都关掉了，点着更干净。\n4. 3.2 的按品牌多方法教程、3.1 的主端激活码生成器都不变。",
- "size": 148812,
- "sha256": "43d83259c1b7b7a283aef2bc7554253f1c19694c75f9b4ddc55e263bc0b68155",
+ "version": "3.4",
+ "notes": "新增「远程协助」：不会弄的时候，请人远程帮你看屏幕、代你点手机。\n1. 首页和「设置」里都多了「远程协助」入口。\n2. 我要求助：点「开始共享屏幕」→ 按提示打开无障碍服务 → 把 8 位协助码念给对方，对方就能看到你的手机屏幕并帮你点。\n3. 我来帮人：输入对方的协助码连上，就能看到对方屏幕，直接在画面上点、滑，还能点「返回 / 主页 / 最近任务」。\n4. 帮人时你这边也能看到对方连上电视的页面，缺哪一步、哪里点错了当场能指出来。\n5. 屏幕画面是加密传输的，协助码用过一次就作废，停下来就是断开。\n6. 两端都要装 3.4 才能互相连；3.3 的去黑框、3.2 的按品牌教程、3.1 的激活码生成器都不变。",
+ "size": 173688,
+ "sha256": "3a59d4e3349b7fb7e6f4223e3846e9a6894958f970a9cf7c84f218f0d6caf441",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.3.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.3.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.3.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.3.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.3.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.3.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.4.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.4.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.4.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.4.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.4.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.4.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
