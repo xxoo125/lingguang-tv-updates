@@ -1,15 +1,15 @@
 {
- "version": "3.19",
- "notes": "新增「安装包管理」：\n1. 设置 → 维护 → 安装包管理，能看到手机里下载好的 .apk（下载的、浏览器下的、推送选择的都在）。\n2. 点一个安装包，可以「安装到手机」「装到电视」「分享」或「删除」；每个包里还显示大小、时间，能识别出应用名。\n3. 第一次进去会让你开启文件访问权限，只用来找 .apk 文件，不动别的文件。",
- "size": 231523,
- "sha256": "561c4893191866dff050654cf10a971f3553af569cf5312f34f0466d50683391",
+ "version": "3.20",
+ "notes": "新增「安装包管理」：\n1. 设置 → 维护 → 安装包管理，能看到手机里下载好的 .apk（浏览器下的、下载目录里的、更新下载的都能找到），显示大小、时间和版本号。\n2. 点一个安装包，可以「安装到手机」「装到电视」「分享」或「删除」。\n3. 第一次进去会让你开启文件访问权限，只用来找 .apk 文件，不动别的文件。",
+ "size": 231526,
+ "sha256": "703aeb5cb7b2d667f7e73dcf45ff0408c520b1c4d5a669250c330a170abcc0b5",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.19.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.19.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.19.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.19.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.19.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.19.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.20.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.20.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.20.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.20.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.20.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.20.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
