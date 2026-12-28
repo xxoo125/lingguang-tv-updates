@@ -1,13 +1,13 @@
 {
- "version": "3.27",
- "notes": "电视桌面页又加回了灵光桌面，现在一共 3 个桌面：\n1. Halo TV、Aerial 各有标准版、守护版、轻量版三个版本，按电视新旧挑一个就行；灵光桌面只有一个版本，不用挑。\n2. 安装后可选「仅安装 / 设为默认桌面 / 开启守护」，点一下「安装并配置」就全弄好。\n3. 页面下面还能看当前默认桌面、停桌面守护、调电视字号。\n4. 首页快捷的「电视桌面」点进来就是新页面。",
- "size": 36167212,
- "sha256": "74ee7f6092cd742c6c60b25886fc74b3f3abbdea724776267b562b6c05830149",
+ "version": "3.28",
+ "notes": "照着口袋助手补齐了几样，也把通道体检补成 7 条：\n1. 新增「桌面管理」：列出电视上已装的桌面，能设为默认、启动、停用/启用、卸载；电视上只剩一个桌面时会拦住不让停用和卸载，免得黑屏。\n2. 通道体检从 6 条变 7 条：多了一条「安装通道」，测的是电脑能不能直接给电视装应用（TCL 等品牌会拦，拦了就标红提示换别的方式）。\n3. 新增「电视精简」：把系统预装应用分成建议删、可删、锁定三档，勾选后一键精简；删错了在下面「恢复已卸载的应用」里单个装回或一键全部装回。\n4. 新增「助手推荐应用」：小草助手挪到这里了（TCL/海信/小米版和通用版两个按钮），不用再单独开一页。\n5. 新增独立「桌面守护」页：顶部看守护状态、最近心跳、守护目标和当前电视桌面；下面是守护体检、电视去广告（停用广告服务 + 去广告 DNS + 关个性化跟踪 + 关屏保广告）、系统优化（关动画、屏幕常亮等），都能一键恢复。\n6. 首页快捷入口跟着重排了：电视桌面、桌面守护、桌面管理、电视精简、助手推荐应用、安装应用到电视、虚拟遥控器、应用管理、自启管理、通道体检、远程协助、开启 ADB 教程。",
+ "size": 36187689,
+ "sha256": "caeb79018cb4e5f59a03da851c37e89de0d84923694c67aa2f012f9b4958076b",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.27.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.27/tvhelper-3.27.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.27/tvhelper-3.27.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.27/tvhelper-3.27.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.28.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.28/tvhelper-3.28.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.28/tvhelper-3.28.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.28/tvhelper-3.28.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
