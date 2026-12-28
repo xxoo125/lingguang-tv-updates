@@ -1,15 +1,15 @@
 {
- "version": "3.2",
- "notes": "开启 ADB 教程改成「每个品牌好几种方法」了：\n1. 小米、TCL/雷鸟、海信/VIDDA、创维/酷开、长虹、康佳、华为/荣耀、海尔、乐视、索尼、飞利浦、微鲸、天猫魔盒等，每个品牌都列了 2～6 种开启方法。\n2. 每种方法都标了「适用」：哪套系统、哪类机型、遥控器有没有数字键，对得上的先试，标「先试」的是最常用的。\n3. 步骤里写了容易踩的坑：重启后开关会复位、工厂模式密码、新固件要开网络调试这些。\n4. 3.1 的主端内置激活码生成器不变。",
- "size": 148810,
- "sha256": "53d05d14dd778413f608c8b8fbe0e017503927f1e6e8791f3e79bf64182300df",
+ "version": "3.3",
+ "notes": "点按时的黑框闪动去掉了：\n1. 底部「首页 / 应用 / 设置」点的时候不再闪一下黑框。\n2. 应用页的「全部 / 用户应用 / 系统应用」筛选、刷新、启动、停用、卸载这些按钮，也都不再闪黑框。\n3. 顺手把整个应用里所有可点的卡片、按钮、列表行、对话框按钮的点击高亮都关掉了，点着更干净。\n4. 3.2 的按品牌多方法教程、3.1 的主端激活码生成器都不变。",
+ "size": 148812,
+ "sha256": "43d83259c1b7b7a283aef2bc7554253f1c19694c75f9b4ddc55e263bc0b68155",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.2.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.2.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.2.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.2.apk",
-  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.2.apk",
-  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.2.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.3.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.3.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.3.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/raw/main/tvhelper/tvhelper-3.3.apk",
+  "https://fastly.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.3.apk",
+  "https://gcore.jsdelivr.net/gh/xxoo125/lingguang-tv-updates@main/tvhelper/tvhelper-3.3.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
