@@ -1,13 +1,13 @@
 {
- "version": "3.44",
- "notes": "本版四件事：①远程协助「同线也会合不上」修复——共享端现在同时守着所有线路（专用线路优先），帮人端连到哪条线都能碰上，不再各说各话；②中转配置（relay.json）拉取失败会记进日志，连不上发日志一眼能看出断在哪；③共享屏幕不用点两次——通知权限弹窗回来后自动接着弹屏幕授权；④新增「手把手指导模式」：帮人端一键发起观看，对方跟着大字教程在电视上开 ADB；教程页新增大字模式，远程指导时看得清。\n配套：灵光桌面升级到 1.4，新增「手机助手受控」——电视上开启后，手机助手不用开 ADB 也能连（截屏、打开应用、安装应用），首次连接电视上点「允许」配对。上一版的都在：协助码可设固定码、改码按钮、粘贴宽容识别、连接记日志。",
- "size": 36208240,
- "sha256": "51a56373329c75a1acfc3b5e4be1567777245b45f8cdb262c4d5d382386e86bc",
+ "version": "3.45",
+ "notes": "本版是 3.44 的找茬修复，共六件：①重要安全修复——桌面「手机助手受控」此前只在配对时验证，配对前直接发命令可能被局域网内其他设备绕过「电视上点允许」操控电视；现在所有命令都要求先完成配对。②修复首次配对死锁：手机等电视确认从 20 秒放宽到 70 秒；电视上点「允许」时若手机已断开，不再写入半配对状态，不会再出现「必须去电视上重置配对」。③补上同线会合的时序漏洞：专用线路配置拉到后共享端立即补开专线监听（此前可能漏守专线，两端都拿到专线时反而碰不上）；配置拉取失败改为 10 秒起步持续重试，不再一次失败就放弃。④共享端状态不再被单条公共线路失败吓人：至少一条线路连上就显示正常等待，全部失败才警告。⑤画面流量优化：对方连上后画面只发对方所在那条线（此前 6 条线全发，手机热点吃力），每 10 秒广播一次兜底。⑥修「开始共享屏幕」在权限弹窗停留过久可能叠出两个系统窗口的问题。\n配套：灵光桌面 1.4.1（受控服务鉴权修复，本次已同步上传 CNB 与 GitHub）。",
+ "size": 36208243,
+ "sha256": "eff6dd5e4260e389a7315697b4cd56568f1bbe37096cc448f83202b26fc2b219",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.44.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.44/tvhelper-3.44.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.44/tvhelper-3.44.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.44/tvhelper-3.44.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.45.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.45/tvhelper-3.45.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.45/tvhelper-3.45.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.45/tvhelper-3.45.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
