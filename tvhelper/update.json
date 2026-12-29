@@ -1,13 +1,13 @@
 {
- "version": "3.33",
- "notes": "首页把「虚拟遥控器」那个入口去掉了，列表更清爽；想用遥控器，从「设备」页里的「遥控器」还能打开。\n上一版的两件事都在：\n1. 遥控器里「重启电视」按钮（在唤醒 / 电源 / 休眠 旁边）：先确认，再重启，重启完要重新连一次电视。\n2. 灵光桌面「开机自动打开」：在「安装TV桌面」里把灵光桌面更新安装，再到「桌面管理」设为默认桌面；电视上按遥控器菜单键选「开机自动打开」→ 挑「千寻」，重启电视就直接进千寻直播。",
- "size": 36191856,
- "sha256": "8b2929129cb61e1a7a4d78e03b334468d2be860d26830d33adc64ff717bed244",
- "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.33.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.33/tvhelper-3.33.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.33/tvhelper-3.33.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.33/tvhelper-3.33.apk"
- ],
- "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
+  "version": "3.35",
+  "notes": "首页快捷功能新增「一键开启 ADB」：电视重启后 ADB 调试被系统关掉时，连上电视点一下就能重新打开，不用再去设置里翻开关；手机没连上电视时会提示先看「开启 ADB 教程」。\n上一版（3.34）的修复也在：设为默认桌面、桌面守护在部分桌面上切换失败的问题已修好。",
+  "size": 36195952,
+  "sha256": "33afe29a14779b8a11bf50074e4141a0fb8196c939bc17cabbc043b990a9d05e",
+  "apks": [
+     "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.35.apk",
+     "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.35/tvhelper-3.35.apk",
+     "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.35/tvhelper-3.35.apk",
+     "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.35/tvhelper-3.35.apk"
+  ],
+  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
