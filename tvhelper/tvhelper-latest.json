@@ -1,13 +1,13 @@
 {
- "version": "3.37",
- "notes": "一键开启 ADB 再进一步：手机没连上电视时，会自动在局域网里认出电视的品牌和型号，直接打开对应的开启教程，不用再自己找是哪个牌子的开法；认不出时才回到教程列表自己选。\n这一版还把激活码生成器开放给了第二台主端设备。\n上一版的都在：一键重开电视 ADB 调试、设默认桌面和桌面守护的切换修复、遥控器「重启电视」、灵光桌面「开机自动打开」。",
+ "version": "3.38",
+ "notes": "远程协助两处修复：共享屏幕那台手机现在能看到中转连接状态，连不上会明确提示，不再干等；协助码输错时会直接说错在哪（比如误输成设备码）。中转服务器加了国内线路，连接更稳。\n上一版的都在：一键开启 ADB 自动认品牌跳教程、双主端激活码生成器、设默认桌面和桌面守护的切换修复。",
  "size": 36200048,
- "sha256": "429a64cfbbdf48d02fee66a2aea35358f4d170ddb274722b0a782679199a57a3",
+ "sha256": "e2eb619a83919940ad945cbbb36684be85d8d54f0ee3f9f04781fa0c888d3b84",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.37.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.37/tvhelper-3.37.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.37/tvhelper-3.37.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.37/tvhelper-3.37.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.38.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.38/tvhelper-3.38.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.38/tvhelper-3.38.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.38/tvhelper-3.38.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
