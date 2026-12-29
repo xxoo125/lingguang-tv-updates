@@ -2,6 +2,5 @@
  "host": "ea9092ce.ala.cn-hangzhou.emqxsl.cn",
  "port": 8883,
  "tls": true,
- "user": "lingguang-tv",
- "pass": "8rx9QeMHY0jkDD"
+ "pass_enc": "Xr2oKwrBeNVczFB5g+Lp5nQGpCToyKWpLV8q/1doNkydR6TJhhUCvjLh"
 }
