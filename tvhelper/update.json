@@ -1,13 +1,13 @@
 {
- "version": "3.39",
- "notes": "修远程协助连不上的问题：把实测不通的中转线路去掉了，加了备用线路，连接更稳；共享屏幕那台手机会显示正在试哪条线路；每次尝试连中转都会记进日志，连不上时在日志页能直接看到并复制，方便发给我排查。\n上一版的都在：共享端中转状态提示、协助码输错提示说清错在哪、双主端激活码生成器等。",
+ "version": "3.41",
+ "notes": "远程协助两个新改进：①「去开启无障碍服务」变一键开启——已开直接告诉你，没开先尝试自动打开，不行再跳设置页并告诉你点哪个开关，开完回页面自动检测；②协助码可以自己设固定码了，点屏幕上显示的码就能改，以后每次共享都用同一个码，也留了换随机码的入口（共享进行中不能改）。\n上一版的都在：修协助码显示和实际不一致导致「对方没响应」、连接假死自动重连、去掉不通的中转线路、连接过程记日志。",
  "size": 36200048,
- "sha256": "640bcbaf8472b914c6c9d526b2bc03ae6395f449d31e34559c47b23f3ce806e0",
+ "sha256": "a30520a1f3b1b10ea8d2c9a2d81f26236f4b988039fd9c34edd553e2ba2677c9",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.39.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.39/tvhelper-3.39.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.39/tvhelper-3.39.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.39/tvhelper-3.39.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.41.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.41/tvhelper-3.41.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.41/tvhelper-3.41.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.41/tvhelper-3.41.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
