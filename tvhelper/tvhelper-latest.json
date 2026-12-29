@@ -1,0 +1,13 @@
+{
+ "version": "3.36",
+ "notes": "一键开启 ADB 再进一步：手机没连上电视时，会自动在局域网里认出电视的品牌和型号，直接打开对应的开启教程，不用再自己找是哪个牌子的开法；认不出时才回到教程列表自己选。\n上一版的都在：一键重开电视 ADB 调试、设默认桌面和桌面守护的切换修复、遥控器「重启电视」、灵光桌面「开机自动打开」。",
+ "size": 36195952,
+ "sha256": "1f06305bbe1f550a7ef6a9bdebae10400b682fe4ff7da816ce518afb25a87c7f",
+ "apks": [
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.36.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.36/tvhelper-3.36.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.36/tvhelper-3.36.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.36/tvhelper-3.36.apk"
+ ],
+ "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
+}
