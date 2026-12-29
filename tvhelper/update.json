@@ -1,13 +1,13 @@
 {
- "version": "3.43",
- "notes": "远程协助重点修复「对方没响应」：①停止共享后协助码不再变，重开共享还是同一个码，帮人端拿旧码也能直接重连；②共享中屏幕上的码始终和后台监听的码保持一致；③双方都会把实际使用的协助码、第一次收发消息的结果记进日志，再连不上发日志来一眼能看出断在哪；④新增专用中转线路支持（配置从更新清单在线取，优先于公共测试线路）；⑤无障碍按钮尝试直达设置列表并定位到本应用。\n上一版的都在：协助码可设固定码、改码按钮、粘贴宽容识别、连接记日志。",
- "size": 36204146,
- "sha256": "e9b19c02813f061142b051434d73337bb3196802d17ce6c05d2e601f836e382a",
+ "version": "3.44",
+ "notes": "本版四件事：①远程协助「同线也会合不上」修复——共享端现在同时守着所有线路（专用线路优先），帮人端连到哪条线都能碰上，不再各说各话；②中转配置（relay.json）拉取失败会记进日志，连不上发日志一眼能看出断在哪；③共享屏幕不用点两次——通知权限弹窗回来后自动接着弹屏幕授权；④新增「手把手指导模式」：帮人端一键发起观看，对方跟着大字教程在电视上开 ADB；教程页新增大字模式，远程指导时看得清。\n配套：灵光桌面升级到 1.4，新增「手机助手受控」——电视上开启后，手机助手不用开 ADB 也能连（截屏、打开应用、安装应用），首次连接电视上点「允许」配对。上一版的都在：协助码可设固定码、改码按钮、粘贴宽容识别、连接记日志。",
+ "size": 36208240,
+ "sha256": "51a56373329c75a1acfc3b5e4be1567777245b45f8cdb262c4d5d382386e86bc",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.43.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.43/tvhelper-3.43.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.43/tvhelper-3.43.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.43/tvhelper-3.43.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.44.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.44/tvhelper-3.44.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.44/tvhelper-3.44.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.44/tvhelper-3.44.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
