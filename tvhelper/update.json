@@ -1,0 +1,13 @@
+{
+ "version": "3.49",
+ "notes": "本版把匿名统计的上报地址换成国内可直连的新域名：之前版本的统计在国内网络发不出去，这版起电视型号、安装记录能正常汇总了（首次会弹一次「帮助改进软件」询问，拒绝则不上报）。另外安装失败时会把电视返回的具体原因记下来，方便针对性修复。功能无变化，可更可不更。",
+ "size": 36216434,
+ "sha256": "7211c598d9fceaf18152f11f3663f8f8dda9326faf404454245af911aede8a8f",
+ "apks": [
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.49.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.49/tvhelper-3.49.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.49/tvhelper-3.49.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.49/tvhelper-3.49.apk"
+ ],
+ "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
+}
