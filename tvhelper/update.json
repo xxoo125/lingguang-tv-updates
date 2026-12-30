@@ -1,13 +1,13 @@
 {
- "version": "3.56",
- "notes": "新增主端支持：DREK-NSVR-DWUD-SP8V 设备可给其他设备出激活码；其余功能不变。",
+ "version": "3.58",
+ "notes": "这版修复远程协助呼叫发送失败的问题：呼叫改在后台线程发出，不再被系统拦截，两台设备可以正常会合。",
  "size": 36224754,
- "sha256": "c3a99ac48f335a7c33aca484c06fb756f235ea0d19268bd1e3feb372ea574136",
+ "sha256": "f5ef28c6d1829e9222076d9ebc7e6b95675686ed14c5d010d851e2dd67e9f563",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.56.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.56/tvhelper-3.56.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.56/tvhelper-3.56.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.56/tvhelper-3.56.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.58.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.58/tvhelper-3.58.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.58/tvhelper-3.58.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.58/tvhelper-3.58.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
