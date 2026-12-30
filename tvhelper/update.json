@@ -1,13 +1,13 @@
 {
- "version": "3.51",
- "notes": "新增设置里的「数据看板」：不用开网页，软件内直接看电视数量、活跃度、品牌分布和安装记录。另外把统计询问弹窗换成了软件同款样式。",
- "size": 36220602,
- "sha256": "8ddac42ed0c999e9d46c0e174de79879a6a32b3d88ef2dad8b1b9efac9bdb698",
+ "version": "3.52",
+ "notes": "这版把软件里所有询问弹窗换成了圆角的软件同款样式，数据看板卡片也放宽了间距，看着不挤了。",
+ "size": 36220672,
+ "sha256": "ba209abe166893441038b95f9fd04532a0b876df509b01a6bdefd78fa378e81e",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.51.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.51/tvhelper-3.51.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.51/tvhelper-3.51.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.51/tvhelper-3.51.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.52.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.52/tvhelper-3.52.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.52/tvhelper-3.52.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.52/tvhelper-3.52.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
