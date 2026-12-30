@@ -1,13 +1,13 @@
 {
- "version": "3.55",
- "notes": "这版把弹窗和字号改回合适的大小，各页面和弹窗的字号统一成一套，不再有大有小。",
+ "version": "3.56",
+ "notes": "新增主端支持：DREK-NSVR-DWUD-SP8V 设备可给其他设备出激活码；其余功能不变。",
  "size": 36224754,
- "sha256": "2872701340c74252155807a43136d6206df9d4f74de69d40c8346afd5d27acf0",
+ "sha256": "c3a99ac48f335a7c33aca484c06fb756f235ea0d19268bd1e3feb372ea574136",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.55.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.55/tvhelper-3.55.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.55/tvhelper-3.55.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.55/tvhelper-3.55.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.56.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.56/tvhelper-3.56.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.56/tvhelper-3.56.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.56/tvhelper-3.56.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
