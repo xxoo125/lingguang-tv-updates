@@ -1,13 +1,13 @@
 {
- "version": "3.52",
- "notes": "这版把软件里所有询问弹窗换成了圆角的软件同款样式，数据看板卡片也放宽了间距，看着不挤了。",
+ "version": "3.53",
+ "notes": "这版把软件里所有系统弹窗都换成了圆角样式，ADB 教程补上了 OPPO、极米和无线调试配对的说明。",
  "size": 36220672,
- "sha256": "ba209abe166893441038b95f9fd04532a0b876df509b01a6bdefd78fa378e81e",
+ "sha256": "4e3873f092e428777fab2979e55c10780a4ec917747fd3ca422741a97f0ba130",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.52.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.52/tvhelper-3.52.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.52/tvhelper-3.52.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.52/tvhelper-3.52.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.53.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.53/tvhelper-3.53.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.53/tvhelper-3.53.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.53/tvhelper-3.53.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
