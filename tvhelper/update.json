@@ -1,14 +1,14 @@
 {
-   "version": "3.62",
-   "notes": "这版修复装了 3.61 后软件打不开的问题，并把出错提示挪到启动最前面：再出任何错都会在屏幕上显示原因，发给我就能定位。一键连接功能不变。",
-   "size": 36224754,
-   "sha256": "662a99960a70cb27173c72166c0a8c5066cbe87a0ed94a1d4a9022d0886336f4",
-   "apks": [
-       "https://cnb.cool/888bbb-2026/lingguang-tv/-/files/fKzzIe8wHkfJ4iB6T6algB/2af91968-f837-4b18-9b41-82a4b62562a1/tvhelper-3.62.apk",
-       "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.62.apk",
-       "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.62/tvhelper-3.62.apk",
-       "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.62/tvhelper-3.62.apk",
-       "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.62/tvhelper-3.62.apk"
-   ],
-   "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
+ "version": "3.63",
+ "notes": "这版把报错改成看得见：万一再出错，屏幕会直接显示错误内容，拍照发我就能定位；启动流程整体加了保护，一键连接功能不变。",
+ "size": 36224754,
+ "sha256": "52124be4d7de7d0e6a8bc308f33459fa860ba552ed4bcf444f1f7508a97e7dc7",
+ "apks": [
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/files/fKzzIe8wHkfJ4iB6T6algB/16ec1f77-8634-4cd2-a647-0376dff8f1f5/tvhelper-3.63.apk",
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.63.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.63/tvhelper-3.63.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.63/tvhelper-3.63.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.63/tvhelper-3.63.apk"
+ ],
+ "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
