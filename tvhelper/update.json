@@ -1,14 +1,14 @@
 {
- "version": "3.58",
- "notes": "这版修复远程协助呼叫发送失败的问题：呼叫改在后台线程发出，不再被系统拦截，两台设备可以正常会合。",
+ "version": "3.59",
+ "notes": "这版修复点开下载链接闪退的问题：链接不再被软件自己接管，会提示用浏览器下载；安装环节也加了保护，不会再崩。",
  "size": 36224754,
- "sha256": "f5ef28c6d1829e9222076d9ebc7e6b95675686ed14c5d010d851e2dd67e9f563",
+ "sha256": "1460ebce3ccd91d540c8c53d4701fd485d3a8abe14b46b0be489487c01a7a551",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/files/fKzzIe8wHkfJ4iB6T6algB/bb665f1e-6bb9-4e2a-8cfc-f28b95e19292/tvhelper-3.58.apk",
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.58.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.58/tvhelper-3.58.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.58/tvhelper-3.58.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.58/tvhelper-3.58.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/files/fKzzIe8wHkfJ4iB6T6algB/bef1686d-8b79-4ed1-afbe-ccd16e4853d2/tvhelper-3.59.apk",
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.59.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.59/tvhelper-3.59.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.59/tvhelper-3.59.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.59/tvhelper-3.59.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
