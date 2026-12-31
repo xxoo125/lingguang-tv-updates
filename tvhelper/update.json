@@ -1,14 +1,14 @@
 {
- "version": "3.59",
- "notes": "这版修复点开下载链接闪退的问题：链接不再被软件自己接管，会提示用浏览器下载；安装环节也加了保护，不会再崩。",
+ "version": "3.60",
+ "notes": "这版修的是发起远程协助连接时闪退的问题：连接流程整体加了保护，出错会提示原因而不是闪退；同时加了全局兜底，万一再崩会把错误原因记录并显示出来，方便精确定位。",
  "size": 36224754,
- "sha256": "1460ebce3ccd91d540c8c53d4701fd485d3a8abe14b46b0be489487c01a7a551",
+ "sha256": "ab8108e8574c12c8a58e8beacdbe311c72f7e5100768310b92b4e535739cb253",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/files/fKzzIe8wHkfJ4iB6T6algB/bef1686d-8b79-4ed1-afbe-ccd16e4853d2/tvhelper-3.59.apk",
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.59.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.59/tvhelper-3.59.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.59/tvhelper-3.59.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.59/tvhelper-3.59.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/files/fKzzIe8wHkfJ4iB6T6algB/f124e728-9d94-43d1-8314-06bc223f40fa/tvhelper-3.60.apk",
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.60.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.60/tvhelper-3.60.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.60/tvhelper-3.60.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.60/tvhelper-3.60.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
