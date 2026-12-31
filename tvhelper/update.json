@@ -1,14 +1,13 @@
 {
- "version": "3.64",
- "notes": "这版保证软件能打开：启动第一步就有提示，万一再出错，屏幕会直接显示错误内容，拍照发我就能定位。一键连接功能不变。",
+ "version": "3.65",
+ "notes": "这版按能正常打开的打包方式重建：远程协助、一键连接、桌面管理全部保留。如果还有问题，启动出错时屏幕会显示错误内容，拍照发我。",
  "size": 36224754,
- "sha256": "721c4bbedfccfe0c77aa55445ba09866344bcd6dfc209dbb1f9c665e59848378",
+ "sha256": "f0f363dbbc08614d8340b02a501a0a706371e2dc73c328880103e23890071b1f",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/files/fKzzIe8wHkfJ4iB6T6algB/50bb3121-f6fd-4f87-9552-634db03bbab3/tvhelper-3.64.apk",
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.64.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.64/tvhelper-3.64.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.64/tvhelper-3.64.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.64/tvhelper-3.64.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/files/fKzzIe8wHkfJ4iB6T6algB/ea3cb31f-806a-4586-864d-406d458c5e68/tvhelper-3.65.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.65/tvhelper-3.65.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.65/tvhelper-3.65.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.65/tvhelper-3.65.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
