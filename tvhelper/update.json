@@ -1,13 +1,13 @@
 {
- "version": "3.67",
- "notes": "这版换了修复路子：不再重打包，直接在能正常打开的包体上只替换功能代码，资源和清单保持原样。远程协助、一键连接等功能全部保留。",
+ "version": "3.68",
+ "notes": "诊断版：启动流程加了出错自曝，万一打不开屏幕会显示原因并写 crash.log。远程协助、一键连接等功能全部保留。",
  "size": 36224754,
- "sha256": "ffd8ba31b8996f8ad3ff7ef252dc0dc590d1cb12c4105b6409ccf16dfd4d2378",
+ "sha256": "14a0df0692424cbf1ddfd51d37c4e987eae1c40163bd902e6ce0e176c4ea3dad",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/files/fKzzIe8wHkfJ4iB6T6algB/d22f19c4-580f-4e2a-8902-603a35d31b5d/tvhelper-3.67.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.67/tvhelper-3.67.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.67/tvhelper-3.67.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.67/tvhelper-3.67.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/files/fKzzIe8wHkfJ4iB6T6algB/d22f19c4-580f-4e2a-8902-603a35d31b5d/tvhelper-3.68.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.68/tvhelper-3.68.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.68/tvhelper-3.68.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.68/tvhelper-3.68.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
