@@ -1,13 +1,13 @@
 {
- "version": "3.70",
- "notes": "远程协助闪退排查版：这版装上后如果再崩，屏幕会弹出出错通知（拍下来发我即可），同时把出错内容和最近状态轨迹自动存到手机 Download 目录（lingguang_tvhelper_crash_*.log），共享屏幕期间全程记录状态轨迹，即使系统底层崩溃也能留下最后线索，一次定位。其余功能不变。",
+ "version": "3.71",
+ "notes": "修复远程协助闪退：病根是3.58重构时埋下的一处内部调用方式错误（后台线程一调用就崩、且不留痕迹），与手机无关。这版只改了这一处调用，其余原样保留。装上后再点一次远程协助验证。",
  "size": 36228908,
- "sha256": "5bf63c99dd27bee2da371706c5a90db972617016d4ec79054e9a5c871ade2e6f",
+ "sha256": "144085ef48a1a5bf007860ccf9743ccb8413cb3c1243bab318f01e1b5817f9b3",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.70.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.70/tvhelper-3.70.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.70/tvhelper-3.70.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.70/tvhelper-3.70.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.71.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.71/tvhelper-3.71.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.71/tvhelper-3.71.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.71/tvhelper-3.71.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
