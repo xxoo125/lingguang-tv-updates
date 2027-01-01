@@ -1,13 +1,13 @@
 {
- "version": "3.72",
- "notes": "搜到电视后自动连接，不用再手动点设备；安装改为流式传输（不再整包推送），失败自动重试并提示保持电视亮屏。针对之前「电视中断了传输」的安装失败问题。",
- "size": 36228908,
- "sha256": "acc5dc538ce9ec8e50851d725e5c9fd3e87b31ebc13bd352358b260cd873fba2",
+ "version": "3.73",
+ "notes": "修复安装失败：定位到安装包传输协议的实现缺陷（历史版本安装失败都受影响），已修复；安装改为整包推送为主、流式传输兜底，失败自动重试。搜到电视自动连接保持不变。",
+ "size": 36233004,
+ "sha256": "c08474e693cc912b9e57b7ff0249439955834be14db00d9908aa82d5ef2ee2b5",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.72.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.72/tvhelper-3.72.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.72/tvhelper-3.72.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.72/tvhelper-3.72.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.73.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.73/tvhelper-3.73.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.73/tvhelper-3.73.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.73/tvhelper-3.73.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
