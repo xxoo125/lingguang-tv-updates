@@ -1,13 +1,13 @@
 {
- "version": "3.71",
- "notes": "修复远程协助闪退：病根是3.58重构时埋下的一处内部调用方式错误（后台线程一调用就崩、且不留痕迹），与手机无关。这版只改了这一处调用，其余原样保留。装上后再点一次远程协助验证。",
+ "version": "3.72",
+ "notes": "搜到电视后自动连接，不用再手动点设备；安装改为流式传输（不再整包推送），失败自动重试并提示保持电视亮屏。针对之前「电视中断了传输」的安装失败问题。",
  "size": 36228908,
- "sha256": "144085ef48a1a5bf007860ccf9743ccb8413cb3c1243bab318f01e1b5817f9b3",
+ "sha256": "acc5dc538ce9ec8e50851d725e5c9fd3e87b31ebc13bd352358b260cd873fba2",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.71.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.71/tvhelper-3.71.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.71/tvhelper-3.71.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.71/tvhelper-3.71.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.72.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.72/tvhelper-3.72.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.72/tvhelper-3.72.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.72/tvhelper-3.72.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
