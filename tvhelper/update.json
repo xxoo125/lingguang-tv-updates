@@ -1,13 +1,13 @@
 {
- "version": "3.68",
- "notes": "诊断版：启动流程加了出错自曝，万一打不开屏幕会显示原因并写 crash.log。远程协助、一键连接等功能全部保留。",
- "size": 36224754,
- "sha256": "14a0df0692424cbf1ddfd51d37c4e987eae1c40163bd902e6ce0e176c4ea3dad",
+ "version": "3.69",
+ "notes": "闪退根因已找到并修复：之前版本打包时把启动流程的正常出口弄丢了，导致一启动就无声闪退。这版回到验证过能打开的底子，只加了一个全局崩溃哨兵：万一还有崩溃，屏幕会显示出错内容并写 crash.log，一次定位。远程协助、一键连接等全部保留。",
+ "size": 36224812,
+ "sha256": "f4225c5410990c7cd11e494ffcbd5c9ae9230e79baeab823045114dd3fcd832b",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/files/fKzzIe8wHkfJ4iB6T6algB/6c27d7e7-5e8a-4d96-87f2-4080b798360b/tvhelper-3.68.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.68/tvhelper-3.68.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.68/tvhelper-3.68.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.68/tvhelper-3.68.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/files/fKzzIe8wHkfJ4iB6T6algB/9738ea8f-fd20-4772-8ea1-8cbd63c296d2/tvhelper-3.69.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.69/tvhelper-3.69.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.69/tvhelper-3.69.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.69/tvhelper-3.69.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
