@@ -1,13 +1,13 @@
 {
- "version": "3.76",
- "notes": "TCL 电视安装被拦自动解锁：安装前临时放开 TCL 的安装校验，装完自动写回原策略；其余逻辑不变。",
- "size": 36233004,
- "sha256": "c7b27ca14d13ca8af71dd373de3d916203b2350e16d748279f27de9d5a8c1c66",
+ "version": "3.77",
+ "notes": "连接提示、设置页、诊断日志、设备中心全面对齐口袋助手：首页提示与连接确认文案更新；设备中心卡片等高；诊断日志只记失败并独立展示；设置页新增品牌卡、赞赏支持入口与彩色图标；新增赞赏页（微信/支付宝赞赏码可保存到相册）。",
+ "size": 36380606,
+ "sha256": "193eedb9892468f335d24d71421ad5f57e07a62af1e24a875143441fffadb7d3",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.76.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.76/tvhelper-3.76.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.76/tvhelper-3.76.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.76/tvhelper-3.76.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.77.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.77/tvhelper-3.77.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.77/tvhelper-3.77.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.77/tvhelper-3.77.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
