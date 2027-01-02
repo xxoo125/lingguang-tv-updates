@@ -1,13 +1,13 @@
 {
- "version": "3.75",
- "notes": "日志分色：成功绿色、进行中黄色、失败红色，与口袋TV助手一致；日志区支持上下拖动，自动停在最新一条。连接与安装逻辑不变。",
+ "version": "3.76",
+ "notes": "TCL 电视安装被拦自动解锁：安装前临时放开 TCL 的安装校验，装完自动写回原策略；其余逻辑不变。",
  "size": 36233004,
- "sha256": "c112915f87173da987a05d7324a48c180dc8bd3d979eb63d80b6ee0c5314965f",
+ "sha256": "c7b27ca14d13ca8af71dd373de3d916203b2350e16d748279f27de9d5a8c1c66",
  "apks": [
-  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.75.apk",
-  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.75/tvhelper-3.75.apk",
-  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.75/tvhelper-3.75.apk",
-  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.75/tvhelper-3.75.apk"
+  "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.76.apk",
+  "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.76/tvhelper-3.76.apk",
+  "https://gh-proxy.com/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.76/tvhelper-3.76.apk",
+  "https://ghproxy.net/https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.76/tvhelper-3.76.apk"
  ],
  "page": "https://github.com/xxoo125/lingguang-tv-updates/tree/main/tvhelper"
 }
