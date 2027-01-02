@@ -1,8 +1,8 @@
 {
  "version": "3.78",
  "notes": "设置页与赞赏页按口袋助手重做：品牌卡和赞赏入口移到设置页顶部；赞赏页改为独立整页（微信/支付宝赞赏码可保存到相册）；检查更新结果改为口袋助手风格弹窗；设置页各功能项换成彩色圆角线性图标。",
- "size": 36380606,
- "sha256": "766b13835d76b50b32e9c6536a939e4013de5ddf4711a7fdceed304cd2a9cfb5",
+ "size": 36384702,
+ "sha256": "cc460a28ef7d1ccc36f2887d07d47d3489e71c2dee0f81f82944825d8f527058",
  "apks": [
   "https://cnb.cool/888bbb-2026/lingguang-tv/-/releases/download/stable/tvhelper-3.78.apk",
   "https://github.com/xxoo125/lingguang-tv-updates/releases/download/tvhelper-3.78/tvhelper-3.78.apk",
